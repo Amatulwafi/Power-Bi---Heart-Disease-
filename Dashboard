@@ -1,0 +1,5 @@
+This project is a Power BI report file (.pbix) that contains data analysis and visualizations created using Microsoft Power BI Desktop. The report includes data cleaning, transformation, and modeling using Power Query and DAX.
+
+The project presents insights through different types of visualizations such as bar charts, line graphs, pie charts, and tables. Relationships between datasets are properly defined, and calculated measures are used to analyze trends and patterns effectively.
+
+This report demonstrates data visualization skills, basic data modeling, and the ability to convert raw data into meaningful insights.
